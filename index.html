@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olivia Hesp — Singer | Songwriter | Producer | Mentor</title>
+<meta name="description" content="Olivia Hesp — singer, songwriter, arranger, producer and artist mentor based in Slaithwaite. Original music, artist mentoring and the gothic series.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --black:  #0a0806;
+  --deep:   #121010;
+  --dark:   #1e1a18;
+  --charcoal:#2e2926;
+  --mid:    #8a7e78;
+  --light:  #b8ada6;
+  --pale:   #e8ddd5;
+  --cream:  #f4ece4;
+  --gold:   #c9a96e;
+  --rose:   #9e6b6b;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--black);color:var(--pale);font-family:'Lato',sans-serif;font-weight:300;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+img{display:block;max-width:100%;}
+
+/* Grain overlay */
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:1000;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:space-between;align-items:center;padding:24px 56px;transition:all .4s ease;}
+nav.scrolled{background:rgba(10,8,6,.94);backdrop-filter:blur(24px);padding:16px 56px;border-bottom:1px solid rgba(255,255,255,.06);}
+.nav-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:400;font-style:italic;letter-spacing:.04em;color:var(--cream);}
+.nav-links{display:flex;gap:32px;list-style:none;}
+.nav-links a{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);transition:color .25s;}
+.nav-links a:hover{color:var(--cream);}
+.nav-cta{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:9px 22px;border:1px solid rgba(201,169,110,.4);color:var(--gold);transition:all .25s;font-family:'Lato',sans-serif;}
+.nav-cta:hover{background:var(--gold);color:var(--black);}
+
+/* ── HERO ── */
+.hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 40%,rgba(158,107,107,.08) 0%,transparent 60%),radial-gradient(ellipse at 20% 80%,rgba(201,169,110,.05) 0%,transparent 50%),linear-gradient(135deg,#0a0806 0%,#1a1210 40%,#0e0c0a 100%);}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,6,.95) 0%,rgba(10,8,6,.4) 40%,transparent 70%);}
+/* Decorative large text */
+.hero-deco{position:absolute;right:-2%;top:50%;transform:translateY(-50%);font-family:'Playfair Display',serif;font-size:clamp(14rem,22vw,26rem);font-weight:700;font-style:italic;color:rgba(255,255,255,.018);line-height:1;pointer-events:none;user-select:none;letter-spacing:-.02em;}
+.hero-content{position:relative;z-index:2;padding:0 56px 88px;max-width:760px;}
+.hero-tag{display:flex;align-items:center;gap:12px;margin-bottom:28px;animation:fadeUp .9s .2s both;}
+.hero-tag-line{width:36px;height:1px;background:var(--gold);opacity:.6;}
+.hero-tag span{font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);opacity:.8;}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(3.4rem,7vw,7.2rem);font-weight:400;line-height:1.0;letter-spacing:-.01em;color:var(--cream);animation:fadeUp .9s .35s both;}
+.hero h1 em{font-style:italic;color:var(--light);}
+.hero-desc{margin-top:24px;font-size:1rem;font-weight:300;line-height:1.85;color:var(--mid);max-width:480px;animation:fadeUp .9s .5s both;}
+.hero-btns{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp .9s .65s both;}
+.btn-gold{display:inline-block;background:var(--gold);color:var(--black);font-family:'Lato',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:14px 32px;transition:opacity .25s;}
+.btn-gold:hover{opacity:.85;}
+.btn-ghost{display:inline-block;background:transparent;color:var(--light);font-family:'Lato',sans-serif;font-size:.68rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;padding:13px 32px;border:1px solid rgba(184,173,166,.25);transition:all .25s;}
+.btn-ghost:hover{border-color:rgba(184,173,166,.6);color:var(--cream);}
+.hero-scroll{position:absolute;bottom:36px;right:56px;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:2;animation:fadeIn .8s 1.2s both;}
+.hero-scroll span{font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mid);writing-mode:vertical-rl;}
+.scroll-line{width:1px;height:52px;background:linear-gradient(to bottom,var(--gold),transparent);opacity:.4;animation:scrollPulse 2s ease-in-out infinite;}
+@keyframes scrollPulse{0%,100%{opacity:.2;}50%{opacity:.7;}}
+
+/* ── SECTION TAG ── */
+.s-tag{display:inline-flex;align-items:center;gap:10px;margin-bottom:20px;}
+.s-tag-line{width:24px;height:1px;background:var(--gold);opacity:.5;}
+.s-tag span{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);opacity:.7;}
+
+/* ── ABOUT — deep ── */
+.about-section{background:var(--deep);border-top:1px solid rgba(255,255,255,.05);}
+.about-inner{max-width:1200px;margin:0 auto;padding:110px 56px;display:grid;grid-template-columns:1fr 1.4fr;gap:96px;align-items:center;}
+.about-left h2{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,4vw,3.6rem);font-weight:400;line-height:1.1;color:var(--cream);margin-top:14px;}
+.about-left h2 em{font-style:italic;color:var(--gold);}
+.about-left p{margin-top:20px;font-size:.82rem;color:var(--mid);line-height:1.8;}
+.about-right p{font-size:.95rem;line-height:1.95;color:var(--light);margin-bottom:20px;}
+.about-right p strong{color:var(--cream);font-weight:400;}
+.services-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.05);margin-top:48px;border:1px solid rgba(255,255,255,.05);}
+.svc-box{padding:28px 24px;background:var(--deep);transition:background .3s;position:relative;overflow:hidden;}
+.svc-box::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s ease;opacity:.5;}
+.svc-box:hover{background:#181412;}
+.svc-box:hover::before{transform:scaleX(1);}
+.svc-box h4{font-family:'Playfair Display',serif;font-size:1rem;font-weight:400;color:var(--cream);margin-bottom:8px;}
+.svc-box p{font-size:.76rem;color:var(--mid);line-height:1.65;}
+
+/* ── GOTHIC — black ── */
+.gothic-section{background:var(--black);border-top:1px solid rgba(255,255,255,.04);padding:110px 0;position:relative;overflow:hidden;}
+.gothic-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(158,107,107,.06) 0%,transparent 65%);}
+.gothic-inner{max-width:1200px;margin:0 auto;padding:0 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:96px;align-items:center;}
+.gothic-img{position:relative;}
+.gothic-img-placeholder{aspect-ratio:3/4;background:linear-gradient(135deg,#1a1210,#0e0c0a,#160f0f);border:1px solid rgba(158,107,107,.15);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;}
+.gothic-img-placeholder-icon{font-family:'Playfair Display',serif;font-size:5rem;font-style:italic;color:rgba(158,107,107,.15);line-height:1;}
+.gothic-img-placeholder-note{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.15);}
+.gothic-img-badge{position:absolute;bottom:-1px;left:0;right:0;padding:20px 24px;background:linear-gradient(to top,rgba(10,8,6,.95),transparent);}
+.gothic-img-badge span{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);opacity:.8;}
+.gothic-text h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,3.8vw,3.4rem);font-weight:400;line-height:1.1;color:var(--cream);margin-top:14px;}
+.gothic-text h2 em{font-style:italic;color:var(--rose);}
+.gothic-text p{font-size:.92rem;line-height:1.9;color:var(--mid);margin-top:20px;margin-bottom:16px;}
+.gothic-text p strong{color:var(--light);font-weight:400;}
+.gothic-links{margin-top:32px;display:flex;flex-direction:column;gap:10px;}
+.gothic-link-item{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:rgba(255,255,255,.03);border:1px solid rgba(158,107,107,.12);transition:background .2s,border-color .2s;}
+.gothic-link-item:hover{background:rgba(158,107,107,.06);border-color:rgba(158,107,107,.3);}
+.gothic-link-left{display:flex;align-items:center;gap:10px;}
+.gothic-link-icon{width:8px;height:8px;border-radius:50%;background:var(--rose);opacity:.6;flex-shrink:0;}
+.gothic-link-title{font-size:.8rem;color:var(--light);}
+.gothic-link-arrow{font-size:.7rem;color:var(--rose);opacity:.5;}
+.gothic-note{margin-top:20px;font-size:.72rem;color:var(--mid);font-style:italic;opacity:.7;}
+
+/* ── MENTORING — charcoal ── */
+.mentor-section{background:var(--charcoal);border-top:1px solid rgba(255,255,255,.05);padding:110px 0;}
+.mentor-inner{max-width:1200px;margin:0 auto;padding:0 56px;}
+.mentor-head{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:64px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.07);}
+.mentor-head h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,3.8vw,3.4rem);font-weight:400;line-height:1.1;color:var(--cream);margin-top:14px;}
+.mentor-head h2 em{font-style:italic;color:var(--gold);}
+.mentor-head p{font-size:.92rem;line-height:1.85;color:var(--mid);align-self:end;}
+.mentor-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.mentor-card{padding:32px 28px;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.06);position:relative;overflow:hidden;transition:border-color .3s;}
+.mentor-card:hover{border-color:rgba(201,169,110,.2);}
+.mentor-card-num{font-family:'Playfair Display',serif;font-size:3rem;font-weight:400;font-style:italic;color:rgba(201,169,110,.08);line-height:1;margin-bottom:16px;}
+.mentor-card h3{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:400;color:var(--cream);margin-bottom:12px;}
+.mentor-card p{font-size:.78rem;line-height:1.75;color:var(--mid);}
+
+/* ── CONTACT — black ── */
+.contact-section{background:var(--black);border-top:1px solid rgba(255,255,255,.04);padding:110px 0;}
+.contact-inner{max-width:1200px;margin:0 auto;padding:0 56px;display:grid;grid-template-columns:1fr 1.2fr;gap:96px;align-items:start;}
+.contact-left h2{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,4vw,3.8rem);font-weight:400;line-height:1.05;color:var(--cream);margin-top:14px;}
+.contact-left h2 em{font-style:italic;color:var(--gold);}
+.contact-left p{margin-top:18px;font-size:.9rem;line-height:1.85;color:var(--mid);}
+.contact-details{margin-top:36px;display:flex;flex-direction:column;gap:14px;}
+.c-detail{display:flex;align-items:flex-start;gap:14px;}
+.c-detail-dot{width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.5;flex-shrink:0;margin-top:6px;}
+.c-detail-text{font-size:.84rem;color:var(--light);line-height:1.6;}
+.c-detail-text a{color:var(--gold);opacity:.8;transition:opacity .2s;}
+.c-detail-text a:hover{opacity:1;}
+.contact-form{display:flex;flex-direction:column;gap:14px;}
+.f-grp{display:flex;flex-direction:column;gap:7px;}
+.f-grp label{font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);opacity:.7;}
+.f-grp input,.f-grp textarea,.f-grp select{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:12px 16px;color:var(--pale);font-family:'Lato',sans-serif;font-size:.88rem;font-weight:300;outline:none;width:100%;transition:border-color .25s;}
+.f-grp input::placeholder,.f-grp textarea::placeholder{color:rgba(255,255,255,.18);}
+.f-grp input:focus,.f-grp textarea:focus,.f-grp select:focus{border-color:rgba(201,169,110,.4);}
+.f-grp textarea{height:120px;resize:none;}
+.f-grp select option{background:#1a1210;}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.submit-btn{width:100%;padding:14px;background:var(--gold);color:var(--black);font-family:'Lato',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:none;cursor:pointer;transition:opacity .25s;margin-top:4px;}
+.submit-btn:hover{opacity:.85;}
+.form-ok{display:none;text-align:center;padding:40px 0;}
+.form-ok strong{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:400;font-style:italic;color:var(--gold);display:block;margin-bottom:8px;}
+.form-ok p{font-size:.85rem;color:var(--mid);}
+
+/* ── FOOTER ── */
+footer{background:rgba(0,0,0,.6);border-top:1px solid rgba(255,255,255,.05);padding:22px 56px;display:flex;justify-content:space-between;align-items:center;}
+.ft-l{font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.15);}
+.ft-l a{color:rgba(201,169,110,.35);transition:color .2s;}
+.ft-l a:hover{color:rgba(201,169,110,.7);}
+.ft-r{font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.12);}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease;}
+.reveal.on{opacity:1;transform:none;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  nav,nav.scrolled{padding-left:30px;padding-right:30px;}
+  .hero-content{padding:0 30px 80px;}
+  .hero-scroll{right:30px;}
+  .about-inner,.gothic-inner,.contact-inner{padding:0 30px;}
+  .about-inner{grid-template-columns:1fr;gap:48px;}
+  .gothic-inner{grid-template-columns:1fr;gap:48px;}
+  .mentor-inner{padding:0 30px;}
+  .mentor-head{grid-template-columns:1fr;gap:20px;}
+  .mentor-cards{grid-template-columns:1fr 1fr;}
+  .services-row{grid-template-columns:1fr;}
+  .contact-inner{grid-template-columns:1fr;gap:48px;}
+  .about-section,.gothic-section,.mentor-section,.contact-section{padding:80px 0;}
+  footer{padding:18px 30px;}
+}
+@media(max-width:640px){
+  .nav-links{display:none;}
+  .mentor-cards{grid-template-columns:1fr;}
+  .f-row{grid-template-columns:1fr;}
+  footer{flex-direction:column;gap:8px;text-align:center;padding:16px;}
+  .gothic-links{gap:8px;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-name">Olivia Hesp</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#gothic">Gothic Series</a></li>
+    <li><a href="#mentoring">Mentoring</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get in Touch</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-deco">Oh</div>
+  <div class="hero-content">
+    <div class="hero-tag"><div class="hero-tag-line"></div><span>Singer &bull; Songwriter &bull; Producer &bull; Mentor</span></div>
+    <h1>Olivia<br><em>Hesp.</em></h1>
+    <p class="hero-desc">Creating original music, guiding artists to find their voice, and crafting a gothic world of sound and imagery &mdash; based in the Colne Valley, West Yorkshire.</p>
+    <div class="hero-btns">
+      <a href="#about" class="btn-gold">Discover More</a>
+      <a href="#gothic" class="btn-ghost">The Gothic Series</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+  <div class="about-inner">
+    <div class="about-left reveal">
+      <div class="s-tag"><div class="s-tag-line"></div><span>About</span></div>
+      <h2>Music that lives<br>in the <em>marrow.</em></h2>
+      <p>Slaithwaite, West Yorkshire &bull; Available worldwide</p>
+    </div>
+    <div class="about-right reveal">
+      <p>Olivia Hesp is a <strong>singer, songwriter, arranger and producer</strong> with years of experience creating original music and guiding other artists to find and develop their own. Her work spans across rich, carefully crafted originals and a deep commitment to nurturing authentic creative voices.</p>
+      <p>She is also the creator of an ambitious <strong>gothic series</strong> &mdash; a world of atmospheric imagery, original music and curated links that brings a darkly beautiful creative vision to life online.</p>
+      <p>Whether you&rsquo;re here to discover her music, explore the gothic series, or find out about artist mentoring &mdash; welcome.</p>
+      <div class="services-row">
+        <div class="svc-box">
+          <h4>Original Music</h4>
+          <p>Singer, songwriter and arranger &mdash; creating music with depth, atmosphere and intention.</p>
+        </div>
+        <div class="svc-box">
+          <h4>Artist Mentoring</h4>
+          <p>One-to-one guidance for original artists ready to develop their voice and craft.</p>
+        </div>
+        <div class="svc-box">
+          <h4>Gothic Series</h4>
+          <p>A darkly beautiful creative project &mdash; music, imagery and atmosphere combined.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOTHIC SERIES -->
+<section id="gothic" class="gothic-section">
+  <div class="gothic-inner">
+    <div class="gothic-img reveal">
+      <div class="gothic-img-placeholder">
+        <div class="gothic-img-placeholder-icon">&#x2767;</div>
+        <span class="gothic-img-placeholder-note">Key visual coming soon</span>
+      </div>
+      <div class="gothic-img-badge"><span>The Gothic Series &mdash; In Production</span></div>
+    </div>
+    <div class="gothic-text reveal">
+      <div class="s-tag"><div class="s-tag-line"></div><span>The Gothic Series</span></div>
+      <h2>A world of dark<br><em>beauty.</em></h2>
+      <p>A deeply atmospheric creative project fusing <strong>original music</strong> with stunning gothic imagery. The series brings together a carefully curated visual and sonic world &mdash; a space where darkness is beautiful and sound tells the story.</p>
+      <p>The series will live online as an immersive landing page &mdash; striking imagery, original music and a collection of links drawing together the full creative vision.</p>
+      <div class="gothic-links">
+        <div class="gothic-link-item">
+          <div class="gothic-link-left"><div class="gothic-link-icon"></div><span class="gothic-link-title">Listen &mdash; Original Music</span></div>
+          <span class="gothic-link-arrow">&#8594;</span>
+        </div>
+        <div class="gothic-link-item">
+          <div class="gothic-link-left"><div class="gothic-link-icon"></div><span class="gothic-link-title">Gallery &mdash; Gothic Imagery</span></div>
+          <span class="gothic-link-arrow">&#8594;</span>
+        </div>
+        <div class="gothic-link-item">
+          <div class="gothic-link-left"><div class="gothic-link-icon"></div><span class="gothic-link-title">About the Series</span></div>
+          <span class="gothic-link-arrow">&#8594;</span>
+        </div>
+        <div class="gothic-link-item">
+          <div class="gothic-link-left"><div class="gothic-link-icon"></div><span class="gothic-link-title">Social &amp; Updates</span></div>
+          <span class="gothic-link-arrow">&#8594;</span>
+        </div>
+      </div>
+      <p class="gothic-note">Links and imagery will be added once Olivia provides her assets &mdash; this section will become a fully immersive experience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MENTORING -->
+<section id="mentoring" class="mentor-section">
+  <div class="mentor-inner">
+    <div class="mentor-head reveal">
+      <div>
+        <div class="s-tag"><div class="s-tag-line"></div><span>Artist Mentoring</span></div>
+        <h2>Helping original<br>artists <em>find<br>their voice.</em></h2>
+      </div>
+      <p>Olivia has spent years working with original artists &mdash; helping them develop their sound, their craft and their confidence. Her mentoring is personal, honest and rooted in real creative experience.</p>
+    </div>
+    <div class="mentor-cards">
+      <div class="mentor-card reveal">
+        <div class="mentor-card-num">01</div>
+        <h3>Songwriting &amp; Craft</h3>
+        <p>Working through the fundamentals of original songwriting &mdash; structure, melody, lyric, arrangement &mdash; in a way that serves your unique voice, not someone else&rsquo;s formula.</p>
+      </div>
+      <div class="mentor-card reveal">
+        <div class="mentor-card-num">02</div>
+        <h3>Developing Your Sound</h3>
+        <p>Understanding who you are as an artist and how to translate that into a coherent, authentic sonic identity that connects with listeners.</p>
+      </div>
+      <div class="mentor-card reveal">
+        <div class="mentor-card-num">03</div>
+        <h3>Production &amp; Recording</h3>
+        <p>Guidance on bringing your music to life in production &mdash; from arrangement and instrumentation through to recording and the creative decisions that shape a record.</p>
+      </div>
+    </div>
+    <div style="margin-top:48px;text-align:center;" class="reveal">
+      <a href="#contact" class="btn-gold">Enquire About Mentoring</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="contact-inner">
+    <div class="contact-left reveal">
+      <div class="s-tag"><div class="s-tag-line"></div><span>Get in Touch</span></div>
+      <h2>Let&rsquo;s talk<br><em>music.</em></h2>
+      <p>Whether you&rsquo;re interested in artist mentoring, the gothic series, collaborations or just want to say hello &mdash; Olivia would love to hear from you.</p>
+      <div class="contact-details">
+        <div class="c-detail"><div class="c-detail-dot"></div><div class="c-detail-text">Based in <strong style="color:var(--pale);">Slaithwaite, West Yorkshire</strong></div></div>
+        <div class="c-detail"><div class="c-detail-dot"></div><div class="c-detail-text">Available for mentoring, collaborations &amp; creative projects</div></div>
+        <div class="c-detail"><div class="c-detail-dot"></div><div class="c-detail-text">Available for mentoring, one-to-one sessions &amp; creative collaborations worldwide</div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <form id="cForm" class="contact-form">
+        <div class="f-row">
+          <div class="f-grp"><label>Name</label><input type="text" placeholder="Your name" required></div>
+          <div class="f-grp"><label>Email</label><input type="email" placeholder="your@email.com" required></div>
+        </div>
+        <div class="f-grp">
+          <label>What are you interested in?</label>
+          <select><option value="" disabled selected>Select...</option><option>Artist Mentoring</option><option>The Gothic Series</option><option>Music Collaboration</option><option>General Enquiry</option></select>
+        </div>
+        <div class="f-grp"><label>Message</label><textarea placeholder="Tell Olivia a little about yourself and what you&rsquo;re looking for..."></textarea></div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+      <div class="form-ok" id="fOk"><strong>Thank you.</strong><p>Olivia will be in touch soon.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="ft-l">&copy; 2025 Olivia Hesp &mdash; Website by <a href="https://www.franks-media.co.uk" target="_blank" rel="noopener">Franks Media</a></span>
+  <span class="ft-r">Slaithwaite, West Yorkshire</span>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>60),{passive:true});
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});
+},{threshold:0,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('cForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  this.style.display='none';
+  document.getElementById('fOk').style.display='block';
+});
+</script>
+</body>
+</html>
